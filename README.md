@@ -58,7 +58,7 @@ CampusGPT/
 │   ├── manual_evaluation.py
 │   └── evaluation_results_v3.csv
 │
-├── university_analysis/
+├── university analysis/
 │   ├── university_ai_readiness.xlsx
 │   └── top_five_analysis.md
 │
