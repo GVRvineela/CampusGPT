@@ -55,7 +55,7 @@ CampusGPT/
 ├── evaluation/
 │   ├── test_questions.py
 │   ├── run_evaluation.py
-│   ├── manual_evaluation.py
+│   ├── manual_evaluation.xlsx
 │   └── evaluation_results_v3.csv
 │
 ├── university analysis/
